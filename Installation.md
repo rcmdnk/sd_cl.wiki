@@ -3,6 +3,8 @@ then, call it from your `.bashrc` or `.zshrc` like
 
     source /path/to/sd_cl
 
+You can get `sd_cl` by following methods.
+
 ## cURL
 
 You can use an install script on the web like:
