@@ -5,7 +5,7 @@
 * `sd` (Save Directory)
 * `cl` (Change to the Last directory)
 
-`sd` saves current directory to the directory history file.
+`sd` saves the current directory to the directory history file.
 
 If you give a directory name, it saves the given directory.
 
@@ -16,14 +16,14 @@ If it is called w/o arguments, you will move to the last saved directory by `sd`
 It is useful if you are working with GNU screen or tmux.
 You can easily move to other window's directory.
 
-# Use selection mode to select from the history
+# Use the selection mode to select from the history
 
 By the default, 20 directories are kept as a history.
 
 You can choose from the history by using `cl -c` and go there.
 
 This command invokes a selection tool defined by `SD_CL_TOOL`,
-, one of installed selection tools or shell interactive selection.
+one of the installed selection tools or shell interactive selection.
 (See below for more details.)
 
 ## Other lists
