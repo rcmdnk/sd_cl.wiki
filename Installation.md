@@ -1,11 +1,9 @@
-## Installation
-
 Get `sd_cl` and set to where you like,
 then, call it from your `.bashrc` or `.zshrc` like
 
     source /path/to/sd_cl
 
-### cURL
+## cURL
 
 You can use an install script on the web like:
 
@@ -18,7 +16,7 @@ If you want to install other directory, do like:
 
     $ curl -fsSL https://raw.github.com/rcmdnk/sd_cl/install/install.sh|  prefix=~/usr/local/ sh
 
-### Homebrew at OS X
+## Homebrew at OS X
 
 On Mac, you can install scripts by [Homebrew](https://github.com/mxcl/homebrew):
 
@@ -42,6 +40,6 @@ and do `brew file install`, you will have all useful scripts in
 
 This installs `sd_cl` to `${HOMEBREW_PREFIX}/etc` (default: `/usr/local/etc/`).
 
-### Download
+## Download
 
 Or, simply download scripts and set where you like.
